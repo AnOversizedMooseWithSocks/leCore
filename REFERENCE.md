@@ -87,9 +87,9 @@
 
 | module | what it is | lines |
 |---|---|---|
+| [`holographic_session.py`](#holographic-session) | SESSION -- never compute the same conversation prefix twice. | 253 |
 | [`holographic_session.py`](#holographic-session) | SESSION STORE -- contexts that outlive the process. | 360 |
 | [`holographic_session.py`](#holographic-session) | holographic_session.py -- ONE render session that ties the disconnected rendering threads together. | 227 |
-| [`holographic_session.py`](#holographic-session) | SESSION -- never compute the same conversation prefix twice. | 253 |
 
 ### `splat*` family (7)
 
@@ -108,8 +108,8 @@
 | module | what it is | lines |
 |---|---|---|
 | [`holographic_superposed.py`](#holographic-superposed) | holographic_superposed.py  --  parallel computation in superposition (the WIDTH faculty). | 363 |
-| [`holographic_superposed.py`](#holographic-superposed) | holographic_superposed.py -- SUPERPOSED FROZEN ENCODERS: several text channels in one hypervector, plus a | 586 |
 | [`holographic_superposed.py`](#holographic-superposed) | COMPATIBILITY SHIM -- this module moved to `holographic_supermemory`. | 51 |
+| [`holographic_superposed.py`](#holographic-superposed) | holographic_superposed.py -- SUPERPOSED FROZEN ENCODERS: several text channels in one hypervector, plus a | 586 |
 
 ### Core & standalone (776)
 
@@ -495,8 +495,8 @@
 | [`holographic_mcp.py`](#holographic-mcp) | holographic_mcp.py -- leCore as an MCP server (Model Context Protocol, JSON-RPC 2.0 over | 2904 |
 | [`holographic_meaning.py`](#holographic-meaning) | holographic_meaning.py -- FIND AN ANSWER BY WHAT A QUESTION MEANS, LEARN NEW WORDINGS AS THEY ARRIVE, AND | 1466 |
 | [`holographic_meaning_predict.py`](#holographic-meaning-predict) | Generation with structure: predict a next-MEANING vector and settle it, rather | 198 |
-| [`holographic_measure.py`](#holographic-measure) | MEASURE -- perplexity with error bars, and decisions that respect them. | 195 |
 | [`holographic_measure.py`](#holographic-measure) | The variance harness: every headline number gets a mean, a spread, and a confidence | 187 |
+| [`holographic_measure.py`](#holographic-measure) | MEASURE -- perplexity with error bars, and decisions that respect them. | 195 |
 | [`holographic_memcurate.py`](#holographic-memcurate) | MEMCURATE -- curation, decay and reflection over the memory partition (NOOA section 6, item 5). | 585 |
 | [`holographic_memory.py`](#holographic-memory) | MEMORY -- the Galvatron's own store, built on leCore's holographic database. | 241 |
 | [`holographic_memoryhome.py`](#holographic-memoryhome) | holographic_memoryhome.py -- the MEMORY home (consolidation backlog H6): keep the hot working set where the CP | 165 |
@@ -579,8 +579,8 @@
 | [`holographic_plate.py`](#holographic-plate) | PLATE -- render_specimen's pipeline with a FIXED white point instead of a searched one. | 227 |
 | [`holographic_plugin.py`](#holographic-plugin) | PLUGINS -- extend a mind's verb surface without growing the core. | 684 |
 | [`holographic_pointsplat.py`](#holographic-pointsplat) | holographic_pointsplat -- render a cloud of 3D points (particles) into a camera image. | 175 |
-| [`holographic_policy.py`](#holographic-policy) | holographic_policy.py -- ROUTING POLICIES AS HYPERVECTOR PROGRAMS (backlog v2, E4'). | 177 |
 | [`holographic_policy.py`](#holographic-policy) | POLICY-1 -- the resource policy an OPERATOR sets (holographic_policy). | 181 |
+| [`holographic_policy.py`](#holographic-policy) | holographic_policy.py -- ROUTING POLICIES AS HYPERVECTOR PROGRAMS (backlog v2, E4'). | 177 |
 | [`holographic_postcheck.py`](#holographic-postcheck) | POSTCHECK -- did that call actually produce anything USABLE? The silent half of runtime discovery. | 626 |
 | [`holographic_postfx.py`](#holographic-postfx) | holographic_postfx.py -- composable post-processing for the rasterized (H, W, 3) pixel output. | 967 |
 | [`holographic_predictive.py`](#holographic-predictive) | A predictive loop on the holographic substrate: turn a passive associative | 298 |
@@ -632,8 +632,8 @@
 | [`holographic_reanchor.py`](#holographic-reanchor) | Re-anchoring is load-bearing for deep traversal -- the audit, and the contrast the other tests don't show. | 97 |
 | [`holographic_reasoning.py`](#holographic-reasoning) | holographic_reasoning.py | 397 |
 | [`holographic_recallguard.py`](#holographic-recallguard) | RECALL GUARD -- make any ranked candidate list PROVABLY COMPLETE for lexically-reachable answers. | 112 |
-| [`holographic_recipe.py`](#holographic-recipe) | RECIPE -- ship what leCore ADDED, not the model it was added to. | 334 |
 | [`holographic_recipe.py`](#holographic-recipe) | A generative recipe-store for constructed holostuff structures. | 206 |
+| [`holographic_recipe.py`](#holographic-recipe) | RECIPE -- ship what leCore ADDED, not the model it was added to. | 334 |
 | [`holographic_recipeops.py`](#holographic-recipeops) | StructureRecipe validator + edit operators (ARCH-1): the recipe equivalent of the mesh Euler operators. | 264 |
 | [`holographic_reclock.py`](#holographic-reclock) | holographic_reclock.py -- sample when an AXIS moves, not when time passes ("make the boring property the | 313 |
 | [`holographic_recurrent.py`](#holographic-recurrent) | A gradient-free RECURRENT layer for the holographic engine: reservoir computing. | 456 |
@@ -800,8 +800,8 @@
 | [`holographic_toolusage.py`](#holographic-toolusage) | holographic_toolusage.py -- the READ VIEW of the tool door's audit (what `mind.tool_usage` returns). | 87 |
 | [`holographic_topology.py`](#holographic-topology) | Principled topology by persistent homology (EXP-7). | 288 |
 | [`holographic_transfer.py`](#holographic-transfer) | holographic_transfer.py -- KERNEL SCATTER / GATHER: the ONE bundle/readout under every particle<->grid transfe | 224 |
-| [`holographic_transform.py`](#holographic-transform) | TRANSFORM -- rebuild a model where the MEASUREMENT says it needs rebuilding. | 189 |
 | [`holographic_transform.py`](#holographic-transform) | holographic_transform.py -- TRANSFORM UTILITIES for a modeling app (modeling-app backlog, item G). | 297 |
+| [`holographic_transform.py`](#holographic-transform) | TRANSFORM -- rebuild a model where the MEASUREMENT says it needs rebuilding. | 189 |
 | [`holographic_transform_space.py`](#holographic-transform-space) | holographic_transform_space.py -- the TRANSFORM + SPACE model behind a gizmo. A gizmo is a UI; the backend it | 176 |
 | [`holographic_transformbank.py`](#holographic-transformbank) | holographic_transformbank.py -- a prebuilt map of hypervector transforms, and what it can and cannot hold. | 358 |
 | [`holographic_transformhome.py`](#holographic-transformhome) | holographic_transformhome.py -- the TRANSFORM home (consolidation backlog H5): one facade over "move / rotate  | 223 |
@@ -17393,39 +17393,6 @@
 
 ### holographic_measure.py
 
-> MEASURE -- perplexity with error bars, and decisions that respect them.
->
-> Moose asked what assimilation is actually doing. The answer, from his own run:
-> 265 tensors examined over 149 seconds, 18 CHANGED, of which repair reverted 12
-> as harmful, leaving SIX; original 76.83, assimilated 81.71 (6.4% WORSE),
-> repaired 75.06 -- reported as "beats the original: True".
->
-> Then I measured the measurement. On his real model, from the assessment
-> bundle's own per-token likelihoods:
->     bootstrap 95% CI over 161 positions:  16.90 .. 36.61, i.e. +/-38.5%
->     in 40-token chunks the spread is      +/-47.4%
-> THE 2.3% "WIN" SITS DEEP INSIDE THE NOISE. It is not a small effect, it is an
-> effect that was never measured. Every gate in this pipeline compared two point
-> estimates on a few dozen tokens and reported a verdict as if it were a fact.
->
-> This module makes that impossible. It returns a perplexity WITH a bootstrap
-> confidence interval, and `better_than` returns one of BETTER, WORSE or
-> INDISTINGUISHABLE -- because "indistinguishable" is the honest verdict for most
-> of what this pipeline has been deciding, and a comparison that cannot say so
-> will always find a winner.
->
-> THE PRACTICAL CONSEQUENCE, and it is uncomfortable: with a 42-token probe
-> nothing under about 40% is decidable. Either measure on far more tokens, or
-> stop claiming small wins. Both are fine; pretending is not.
-
-**Public API:**
-
-- `def measure(runtime, token_ids, resamples, alpha, seed)` -- Perplexity AND its uncertainty, from the per-token likelihoods.
-- `def better_than(a, b, alpha, seed, resamples)` -- Is model A better than model B, or is the difference undecidable?
-- `def tokens_needed(reference, effect_pct, alpha)` -- How many tokens would be needed to RESOLVE an effect of this size.
-
-### holographic_measure.py
-
 > The variance harness: every headline number gets a mean, a spread, and a confidence
 > interval across seeds -- so a lucky-seed point estimate can't pass as a real result.
 >
@@ -17456,6 +17423,39 @@
 - `def assert_robust(stats, floor)` -- Pass only if the LOWER CI bound clears the floor -- not just the mean. This is
 - `def is_fragile(stats, margin_floor)` -- A claim is FRAGILE if its spread is large relative to how far its mean sits above
 - `def report(name, stats, floor)` -- Format a stats dict as 'name: mean +/- std (95% CI [lo, hi], n)', with a
+
+### holographic_measure.py
+
+> MEASURE -- perplexity with error bars, and decisions that respect them.
+>
+> Moose asked what assimilation is actually doing. The answer, from his own run:
+> 265 tensors examined over 149 seconds, 18 CHANGED, of which repair reverted 12
+> as harmful, leaving SIX; original 76.83, assimilated 81.71 (6.4% WORSE),
+> repaired 75.06 -- reported as "beats the original: True".
+>
+> Then I measured the measurement. On his real model, from the assessment
+> bundle's own per-token likelihoods:
+>     bootstrap 95% CI over 161 positions:  16.90 .. 36.61, i.e. +/-38.5%
+>     in 40-token chunks the spread is      +/-47.4%
+> THE 2.3% "WIN" SITS DEEP INSIDE THE NOISE. It is not a small effect, it is an
+> effect that was never measured. Every gate in this pipeline compared two point
+> estimates on a few dozen tokens and reported a verdict as if it were a fact.
+>
+> This module makes that impossible. It returns a perplexity WITH a bootstrap
+> confidence interval, and `better_than` returns one of BETTER, WORSE or
+> INDISTINGUISHABLE -- because "indistinguishable" is the honest verdict for most
+> of what this pipeline has been deciding, and a comparison that cannot say so
+> will always find a winner.
+>
+> THE PRACTICAL CONSEQUENCE, and it is uncomfortable: with a 42-token probe
+> nothing under about 40% is decidable. Either measure on far more tokens, or
+> stop claiming small wins. Both are fine; pretending is not.
+
+**Public API:**
+
+- `def measure(runtime, token_ids, resamples, alpha, seed)` -- Perplexity AND its uncertainty, from the per-token likelihoods.
+- `def better_than(a, b, alpha, seed, resamples)` -- Is model A better than model B, or is the difference undecidable?
+- `def tokens_needed(reference, effect_pct, alpha)` -- How many tokens would be needed to RESOLVE an effect of this size.
 
 ### holographic_memcurate.py
 
@@ -22053,40 +22053,6 @@
 
 ### holographic_policy.py
 
-> holographic_policy.py -- ROUTING POLICIES AS HYPERVECTOR PROGRAMS (backlog v2, E4').
->
-> leOS kept its decision trees as Python node objects -- policy living OUTSIDE the substrate, where
-> it cannot be stored, composed, priced, or audited by the engine's own machinery. Here a policy IS
-> a HoloMachine program: an alternating sequence of IFMATCH(prototype) / CALL-style action steps,
-> ASSEMBLED into one hypervector by the VM's own instruction encoding and DECODED back for
-> execution and audit. The policy is therefore data in the engine's one space: storable in the
-> function library, content-addressable, inspectable step by step, and (via the installed
-> certify->compile pipeline) a candidate for exact-weight baking -- the nearest published relative
-> is Tracr (RASP->transformer weights, an interpretability testbed with one-hot streams and no
-> learned policies or certificates); the combination of experience-learned routing + vector program
-> + decode-audit is this engine's own.
->
-> EXECUTION SEMANTICS (deliberately small, honest scope): steps are evaluated in order; an IFMATCH
-> step whose prototype matches the context (cosine >= its threshold) routes to its paired ACTION
-> and stops -- first match wins, and the LAST step must be an unconditional fallback (enforced at
-> build time; a policy with no fallback is refused, the leOS rule kept). Path provenance is always
-> returned: {action, step, similarity, path} -- an answer without its route is the failure mode the
-> decision layer exists to prevent.
->
-> LEVER-7 SHORTCUT: execute() accepts an optional DisplacementTrace; a gated hit on the context
-> serves the remembered action atom BEFORE the program runs (the tree-evolution shortcut, with the
-> full reflex gate rather than a bare 0.80 threshold). OUTCOMES feed back through the same trace.
->
-> Deterministic; NumPy + stdlib; atoms seed-derived. The program vector round-trip is asserted in
-> the selftest: decode(assemble(steps)) == steps, per instruction, via the VM's own codebooks.
-
-**Public API:**
-
-- `class PolicyProgram` -- One routing policy: steps = [(prototype_tag, action_tag, threshold), ...] with the final
-- `def seed_policy_loop_recovery(dim, seed)` -- The LOOP_RECOVERY reference policy (leOS seed tree, ported as a program): a looping/echoing
-
-### holographic_policy.py
-
 > POLICY-1 -- the resource policy an OPERATOR sets (holographic_policy).
 >
 > WHY THIS EXISTS
@@ -22133,6 +22099,40 @@
 **Public API:**
 
 - `class ResourcePolicy` -- What this process is ALLOWED to use. Caps the measured gates; never forces them.
+
+### holographic_policy.py
+
+> holographic_policy.py -- ROUTING POLICIES AS HYPERVECTOR PROGRAMS (backlog v2, E4').
+>
+> leOS kept its decision trees as Python node objects -- policy living OUTSIDE the substrate, where
+> it cannot be stored, composed, priced, or audited by the engine's own machinery. Here a policy IS
+> a HoloMachine program: an alternating sequence of IFMATCH(prototype) / CALL-style action steps,
+> ASSEMBLED into one hypervector by the VM's own instruction encoding and DECODED back for
+> execution and audit. The policy is therefore data in the engine's one space: storable in the
+> function library, content-addressable, inspectable step by step, and (via the installed
+> certify->compile pipeline) a candidate for exact-weight baking -- the nearest published relative
+> is Tracr (RASP->transformer weights, an interpretability testbed with one-hot streams and no
+> learned policies or certificates); the combination of experience-learned routing + vector program
+> + decode-audit is this engine's own.
+>
+> EXECUTION SEMANTICS (deliberately small, honest scope): steps are evaluated in order; an IFMATCH
+> step whose prototype matches the context (cosine >= its threshold) routes to its paired ACTION
+> and stops -- first match wins, and the LAST step must be an unconditional fallback (enforced at
+> build time; a policy with no fallback is refused, the leOS rule kept). Path provenance is always
+> returned: {action, step, similarity, path} -- an answer without its route is the failure mode the
+> decision layer exists to prevent.
+>
+> LEVER-7 SHORTCUT: execute() accepts an optional DisplacementTrace; a gated hit on the context
+> serves the remembered action atom BEFORE the program runs (the tree-evolution shortcut, with the
+> full reflex gate rather than a bare 0.80 threshold). OUTCOMES feed back through the same trace.
+>
+> Deterministic; NumPy + stdlib; atoms seed-derived. The program vector round-trip is asserted in
+> the selftest: decode(assemble(steps)) == steps, per instruction, via the VM's own codebooks.
+
+**Public API:**
+
+- `class PolicyProgram` -- One routing policy: steps = [(prototype_tag, action_tag, threshold), ...] with the final
+- `def seed_policy_loop_recovery(dim, seed)` -- The LOOP_RECOVERY reference policy (leOS seed tree, ported as a program): a looping/echoing
 
 ### holographic_postcheck.py
 
@@ -24468,6 +24468,42 @@
 
 ### holographic_recipe.py
 
+> A generative recipe-store for constructed holostuff structures.
+>
+> WHY THIS EXISTS
+> ---------------
+> The panel's "proven structure has no noise" result: a structure BUILT by a deterministic proof (a
+> derivation over a seed) carries no noise, so it serialises to its *generator* losslessly -- you store the
+> recipe, not the expanded vectors, and replaying the recipe reproduces the structure BIT-FOR-BIT. This is
+> the easy, exact half of generative compression: when we are the builder we already hold the proof, so
+> there is nothing to search for and no residual to code.
+>
+> A `StructureRecipe` is a tiny replayable build-graph. Each op produces one result vector from a seed and
+> earlier results: `atom` (a derived atom -- regenerated from the seed, never stored), `bind`, `bundle`,
+> `permute`, `normalize`. You build your structure THROUGH the recipe, so you get both the vectors and the
+> recipe that regenerates them. Serialising stores only the op list (and the seed) -- a few hundred bytes
+> that regenerate megabytes of structure, exactly.
+>
+> THE ESCAPE HATCH AND THE KEPT NEGATIVE
+> The `raw` op stores a literal vector verbatim. It is the honest boundary: data that was NOT constructed
+> (a measured or random vector) has no short recipe, so it must be stored as-is and gets no compression.
+> The recipe's compression ratio is therefore exactly the *constructed fraction* of the structure -- all
+> recipe -> enormous ratio; all raw -> ~1x. That is the constructed-vs-measured partition made literal.
+>
+> THE CAPACITY-CLIFF POINT
+> Reading structure back out of a single bounded encoded vector degrades past the capacity cliff (crosstalk).
+> A recipe does not: it names its leaves explicitly and replays the construction, so a deeply nested
+> structure is recovered EXACTLY at any depth. The recipe is the right store for deep constructed structure;
+> the expanded superposition is bounded.
+>
+> Pure NumPy + holostuff kernel, deterministic, JSON serialisation (readable), no new dependencies.
+
+**Public API:**
+
+- `class StructureRecipe` -- A replayable build-graph: store the deterministic ops that built a structure, not the vectors.
+
+### holographic_recipe.py
+
 > RECIPE -- ship what leCore ADDED, not the model it was added to.
 >
 > Moose: the inflated model size needs looking at holographically -- we should be
@@ -24519,42 +24555,6 @@
 - `def compress_arrays(rules, arrays, base_weights, energy, bits, mode)` -- Hand the genuinely-new arrays to leCore's OWN delta store.
 - `def cost(rules, arrays, installed_weights)` -- What the recipe saves, in bytes. The number is the whole argument.
 - `def expand(rules, arrays, base_weights)` -- Rebuild the installed model from the recipe. Must be byte-exact.
-
-### holographic_recipe.py
-
-> A generative recipe-store for constructed holostuff structures.
->
-> WHY THIS EXISTS
-> ---------------
-> The panel's "proven structure has no noise" result: a structure BUILT by a deterministic proof (a
-> derivation over a seed) carries no noise, so it serialises to its *generator* losslessly -- you store the
-> recipe, not the expanded vectors, and replaying the recipe reproduces the structure BIT-FOR-BIT. This is
-> the easy, exact half of generative compression: when we are the builder we already hold the proof, so
-> there is nothing to search for and no residual to code.
->
-> A `StructureRecipe` is a tiny replayable build-graph. Each op produces one result vector from a seed and
-> earlier results: `atom` (a derived atom -- regenerated from the seed, never stored), `bind`, `bundle`,
-> `permute`, `normalize`. You build your structure THROUGH the recipe, so you get both the vectors and the
-> recipe that regenerates them. Serialising stores only the op list (and the seed) -- a few hundred bytes
-> that regenerate megabytes of structure, exactly.
->
-> THE ESCAPE HATCH AND THE KEPT NEGATIVE
-> The `raw` op stores a literal vector verbatim. It is the honest boundary: data that was NOT constructed
-> (a measured or random vector) has no short recipe, so it must be stored as-is and gets no compression.
-> The recipe's compression ratio is therefore exactly the *constructed fraction* of the structure -- all
-> recipe -> enormous ratio; all raw -> ~1x. That is the constructed-vs-measured partition made literal.
->
-> THE CAPACITY-CLIFF POINT
-> Reading structure back out of a single bounded encoded vector degrades past the capacity cliff (crosstalk).
-> A recipe does not: it names its leaves explicitly and replays the construction, so a deeply nested
-> structure is recovered EXACTLY at any depth. The recipe is the right store for deep constructed structure;
-> the expanded superposition is bounded.
->
-> Pure NumPy + holostuff kernel, deterministic, JSON serialisation (readable), no new dependencies.
-
-**Public API:**
-
-- `class StructureRecipe` -- A replayable build-graph: store the deterministic ops that built a structure, not the vectors.
 
 ### holographic_recipeops.py
 
@@ -28219,6 +28219,39 @@
 
 ### holographic_session.py
 
+> SESSION -- never compute the same conversation prefix twice.
+>
+> Moose runs a 0.8B on a CPU laptop and it is slow. The single largest waste in a
+> conversation is not the model's arithmetic -- it is that every turn RE-PREFILLS
+> the entire history. MEASURED on a realistic six-turn exchange: 489 tokens
+> processed, of which only 137 were new. SEVENTY-TWO PERCENT OF THE WORK WAS
+> REPEATED, and the fraction grows with every turn.
+>
+> leCore already had the pieces and never joined them: the runtime exposes
+> prefill/step over an InferenceState with copy(), galvacache memoises pure
+> functions at a measured 75% hit rate with bit-identical output, and sessions
+> exist. What was missing is the RADIX TREE -- the structure that answers "what is
+> the longest prefix of this prompt that I have already computed?"
+>
+> WHY A TREE AND NOT A DICTIONARY: turn 4 of a conversation shares its first three
+> turns with turn 3, and a dictionary keyed on the whole prompt misses that
+> completely. vLLM and SGLang call this RadixAttention; the idea is the same
+> whatever the model: index by prefix, resume from the deepest match, compute only
+> the tail.
+>
+> THE GUARANTEE THIS KEEPS, because a cache that changes answers is worse than no
+> cache: resuming from a cached state reproduces a full recompute TO FLOAT
+> ROUNDING -- measured 7.1e-15, machine epsilon. Not bit-identical, and the
+> difference is real rather than pedantic: resuming STEPS the tail while a fresh
+> call PREFILLS it, and the two associate their sums differently. The selftest
+> asserts the measured bound against the live runtime rather than assuming it.
+
+**Public API:**
+
+- `class PrefixCache` -- A radix tree over token sequences, holding inference states.
+
+### holographic_session.py
+
 > SESSION STORE -- contexts that outlive the process.
 >
 > A Galvatron's context is not a transcript, it is STATE: the GDN recurrent
@@ -28278,39 +28311,6 @@
 
 - `def sdf_surface_points(sdf, bounds, n, seed, eps, oversample)` -- Sample points that lie ON an SDF's surface -- the front half of the SDF->splat bridge that was missing.
 - `class RenderSession` -- One scene, every renderer. Holds an SDF, a SurfaceMaterial per object id (or one material for the whole SDF),
-
-### holographic_session.py
-
-> SESSION -- never compute the same conversation prefix twice.
->
-> Moose runs a 0.8B on a CPU laptop and it is slow. The single largest waste in a
-> conversation is not the model's arithmetic -- it is that every turn RE-PREFILLS
-> the entire history. MEASURED on a realistic six-turn exchange: 489 tokens
-> processed, of which only 137 were new. SEVENTY-TWO PERCENT OF THE WORK WAS
-> REPEATED, and the fraction grows with every turn.
->
-> leCore already had the pieces and never joined them: the runtime exposes
-> prefill/step over an InferenceState with copy(), galvacache memoises pure
-> functions at a measured 75% hit rate with bit-identical output, and sessions
-> exist. What was missing is the RADIX TREE -- the structure that answers "what is
-> the longest prefix of this prompt that I have already computed?"
->
-> WHY A TREE AND NOT A DICTIONARY: turn 4 of a conversation shares its first three
-> turns with turn 3, and a dictionary keyed on the whole prompt misses that
-> completely. vLLM and SGLang call this RadixAttention; the idea is the same
-> whatever the model: index by prefix, resume from the deepest match, compute only
-> the tail.
->
-> THE GUARANTEE THIS KEEPS, because a cache that changes answers is worse than no
-> cache: resuming from a cached state reproduces a full recompute TO FLOAT
-> ROUNDING -- measured 7.1e-15, machine epsilon. Not bit-identical, and the
-> difference is real rather than pedantic: resuming STEPS the tail while a fresh
-> call PREFILLS it, and the two associate their sums differently. The selftest
-> asserts the measured bound against the live runtime rather than assuming it.
-
-**Public API:**
-
-- `class PrefixCache` -- A radix tree over token sequences, holding inference states.
 
 ### holographic_sfsprior.py
 
@@ -31029,6 +31029,20 @@
 
 ### holographic_superposed.py
 
+> COMPATIBILITY SHIM -- this module moved to `holographic_supermemory`.
+>
+> WHY THE RENAME (Rule-0 lesson, on record in NOTES): a week-old, DIFFERENT module
+> already lived at holographic/misc/holographic_superposed.py (leOS-ported "computing
+> in superposition"); this one's build audit queried capability phrasings but never
+> grepped the basename, so two unrelated modules shared a name across families -- a
+> discoverability tax caught by the fuzzy-ask demo answering 'misc' for this module's
+> name. The capacity-law memory now lives under its own name; this shim keeps every
+> existing import working forever (additive, backward-compatible only).
+
+*(no public functions or classes -- internal or data-only)*
+
+### holographic_superposed.py
+
 > holographic_superposed.py -- SUPERPOSED FROZEN ENCODERS: several text channels in one hypervector, plus a
 > handful of learned per-channel relevances (the CLM backlog, item E6.1).
 >
@@ -31122,20 +31136,6 @@
 - `class SuperposedEncoder` -- Several frozen text channels superposed into one hypervector under unitary role keys.
 - `class ChannelRelevance` -- Per-channel relevances lam (non-negative, summing to 1), learned from labelled verdicts GRLVQ-style.
 - `class SuperposedDoor` -- A nearest-prototype decision over the superposed encoder, learning from verdicts two ways at once:
-
-### holographic_superposed.py
-
-> COMPATIBILITY SHIM -- this module moved to `holographic_supermemory`.
->
-> WHY THE RENAME (Rule-0 lesson, on record in NOTES): a week-old, DIFFERENT module
-> already lived at holographic/misc/holographic_superposed.py (leOS-ported "computing
-> in superposition"); this one's build audit queried capability phrasings but never
-> grepped the basename, so two unrelated modules shared a name across families -- a
-> discoverability tax caught by the fuzzy-ask demo answering 'misc' for this module's
-> name. The capacity-law memory now lives under its own name; this shim keeps every
-> existing import working forever (additive, backward-compatible only).
-
-*(no public functions or classes -- internal or data-only)*
 
 ### holographic_superres.py
 
@@ -32799,6 +32799,48 @@
 
 ### holographic_transform.py
 
+> holographic_transform.py -- TRANSFORM UTILITIES for a modeling app (modeling-app backlog, item G).
+>
+> The engine has scattered transform bits (scenegraph.translation/rotation/compose_transforms; cosserat's
+> quaternion helpers; splatexport's rotation<->quaternion), but not the full kit a gizmo and a property panel need
+> in one place. This gathers the standard, well-known math:
+>
+>   * decompose(M) -> (translate, rotation-quaternion, scale)   -- what a gizmo reads off a matrix to show handles,
+>     and what a property panel shows as the T/R/S fields;
+>   * compose_trs(translate, quat, scale) -> 4x4                -- the inverse (build a matrix from panel values);
+>   * a quaternion kit -- from/to matrix, from/to axis-angle, from/to euler, multiply, SLERP, rotate a vector
+>     (quaternions are what rotation UI and animation want: no gimbal lock, and slerp gives smooth interpolation);
+>   * look_at(eye, target, up) -> 4x4 view matrix              -- for a camera or an object aimed at a point.
+>
+> Conventions, stated ONCE and held (the backlog's coordinate-convention note): matrices are 4x4 and act on COLUMN
+> vectors, p' = M @ [x, y, z, 1]; compose(A, B) = A @ B means "apply B, then A"; quaternions are (w, x, y, z), unit
+> length; euler angles are (rx, ry, rz) applied X then Y then Z, i.e. R = Rz @ Ry @ Rx; look_at returns an OpenGL
+> view matrix (the camera looks down -z, y is up) to match the engine's Camera. Nothing here is holographic -- it is
+> plain linear algebra a modeling app needs -- so it is kept as a small, readable utility, not dressed up as a bind.
+> Deterministic; NumPy + stdlib only.
+
+**Public API:**
+
+- `def translation(t)` -- A 4x4 translation matrix from a 3-vector.
+- `def scaling(s)` -- A 4x4 scale matrix. `s` is a scalar (uniform) or a 3-vector (per-axis).
+- `def rotation_axis_angle(axis, angle)` -- A 4x4 rotation of `angle` radians about `axis` (Rodrigues' formula).
+- `def compose(*mats)` -- Matrix product M0 @ M1 @ ... -- with the column-vector convention this applies the RIGHTMOST first.
+- `def decompose(M)` -- Split a 4x4 affine transform into (translate (3,), rotation quaternion (4,), scale (3,)). Assumes no shear
+- `def compose_trs(translate, quat, scale)` -- Build a 4x4 from translate (3,), a rotation quaternion (4,), and scale (3,) -- the inverse of decompose.
+- `def quat_normalize(q)`
+- `def quat_mul(a, b)` -- The Hamilton product a*b: the rotation "apply b, then a".
+- `def quat_from_axis_angle(axis, angle)` -- A quaternion for a rotation of `angle` radians about `axis`.
+- `def quat_to_axis_angle(q)` -- Recover (axis, angle) from a quaternion.
+- `def quat_to_matrix(q)` -- The 3x3 rotation matrix for a quaternion.
+- `def quat_from_matrix(R)` -- The quaternion for a 3x3 rotation matrix (Shepperd's method: branch on the largest diagonal term for
+- `def quat_from_euler(rx, ry, rz)` -- A quaternion from euler angles applied X then Y then Z (R = Rz @ Ry @ Rx).
+- `def quat_to_euler(q)` -- Recover euler angles (rx, ry, rz) from a quaternion, inverting R = Rz @ Ry @ Rx. Handles gimbal lock
+- `def quat_slerp(a, b, t)` -- Spherical linear interpolation between two rotations -- constant angular speed, the smooth in-between an
+- `def quat_rotate(q, v)` -- Rotate a 3-vector by a quaternion.
+- `def look_at(eye, target, up)` -- An OpenGL view matrix for a camera at `eye` looking at `target` (the engine's convention: the camera looks
+
+### holographic_transform.py
+
 > TRANSFORM -- rebuild a model where the MEASUREMENT says it needs rebuilding.
 >
 > Everything before this applied leCore's levers uniformly: grow a memory channel
@@ -32840,48 +32882,6 @@
 - `def analyse(weights, cfg)` -- Recover the block structure and per-layer memory from the weights.
 - `def plan(weights, cfg, target_tokens, kv_rank, grow_gain)` -- Decide what to do to each layer, from the analysis rather than by rule.
 - `def apply_plan(weights, cfg, the_plan, progress)` -- Carry out the growth actions. KV compression is a RUNTIME setting and is
-
-### holographic_transform.py
-
-> holographic_transform.py -- TRANSFORM UTILITIES for a modeling app (modeling-app backlog, item G).
->
-> The engine has scattered transform bits (scenegraph.translation/rotation/compose_transforms; cosserat's
-> quaternion helpers; splatexport's rotation<->quaternion), but not the full kit a gizmo and a property panel need
-> in one place. This gathers the standard, well-known math:
->
->   * decompose(M) -> (translate, rotation-quaternion, scale)   -- what a gizmo reads off a matrix to show handles,
->     and what a property panel shows as the T/R/S fields;
->   * compose_trs(translate, quat, scale) -> 4x4                -- the inverse (build a matrix from panel values);
->   * a quaternion kit -- from/to matrix, from/to axis-angle, from/to euler, multiply, SLERP, rotate a vector
->     (quaternions are what rotation UI and animation want: no gimbal lock, and slerp gives smooth interpolation);
->   * look_at(eye, target, up) -> 4x4 view matrix              -- for a camera or an object aimed at a point.
->
-> Conventions, stated ONCE and held (the backlog's coordinate-convention note): matrices are 4x4 and act on COLUMN
-> vectors, p' = M @ [x, y, z, 1]; compose(A, B) = A @ B means "apply B, then A"; quaternions are (w, x, y, z), unit
-> length; euler angles are (rx, ry, rz) applied X then Y then Z, i.e. R = Rz @ Ry @ Rx; look_at returns an OpenGL
-> view matrix (the camera looks down -z, y is up) to match the engine's Camera. Nothing here is holographic -- it is
-> plain linear algebra a modeling app needs -- so it is kept as a small, readable utility, not dressed up as a bind.
-> Deterministic; NumPy + stdlib only.
-
-**Public API:**
-
-- `def translation(t)` -- A 4x4 translation matrix from a 3-vector.
-- `def scaling(s)` -- A 4x4 scale matrix. `s` is a scalar (uniform) or a 3-vector (per-axis).
-- `def rotation_axis_angle(axis, angle)` -- A 4x4 rotation of `angle` radians about `axis` (Rodrigues' formula).
-- `def compose(*mats)` -- Matrix product M0 @ M1 @ ... -- with the column-vector convention this applies the RIGHTMOST first.
-- `def decompose(M)` -- Split a 4x4 affine transform into (translate (3,), rotation quaternion (4,), scale (3,)). Assumes no shear
-- `def compose_trs(translate, quat, scale)` -- Build a 4x4 from translate (3,), a rotation quaternion (4,), and scale (3,) -- the inverse of decompose.
-- `def quat_normalize(q)`
-- `def quat_mul(a, b)` -- The Hamilton product a*b: the rotation "apply b, then a".
-- `def quat_from_axis_angle(axis, angle)` -- A quaternion for a rotation of `angle` radians about `axis`.
-- `def quat_to_axis_angle(q)` -- Recover (axis, angle) from a quaternion.
-- `def quat_to_matrix(q)` -- The 3x3 rotation matrix for a quaternion.
-- `def quat_from_matrix(R)` -- The quaternion for a 3x3 rotation matrix (Shepperd's method: branch on the largest diagonal term for
-- `def quat_from_euler(rx, ry, rz)` -- A quaternion from euler angles applied X then Y then Z (R = Rz @ Ry @ Rx).
-- `def quat_to_euler(q)` -- Recover euler angles (rx, ry, rz) from a quaternion, inverting R = Rz @ Ry @ Rx. Handles gimbal lock
-- `def quat_slerp(a, b, t)` -- Spherical linear interpolation between two rotations -- constant angular speed, the smooth in-between an
-- `def quat_rotate(q, v)` -- Rotate a 3-vector by a quaternion.
-- `def look_at(eye, target, up)` -- An OpenGL view matrix for a camera at `eye` looking at `target` (the engine's convention: the camera looks
 
 ### holographic_transform_space.py
 
