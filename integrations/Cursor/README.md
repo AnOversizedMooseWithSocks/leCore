@@ -11,7 +11,7 @@ so this folder is documentation only.
 3. Disable pre-enabled Cursor-hosted models to avoid routing conflicts.
 4. In the OpenAI section, enable **Override OpenAI Base URL** and enter:
    `http://localhost:8402/v1`
-   (hosted: `https://api.openzoo.fun/v1`) — include the `/v1` suffix; Cursor
+   (hosted: `https://aichat.fyi/v1`) — include the `/v1` suffix; Cursor
    appends `/chat/completions` itself.
 5. **OpenAI API Key**: `sk-openzoo` (any value for local; real key for hosted).
    Despite the "OpenAI" label, this key is sent to the overridden endpoint.

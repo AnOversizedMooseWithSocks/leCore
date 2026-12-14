@@ -1,11 +1,11 @@
 """
 title: openzoo
 author: leCore / openzoo
-author_url: https://openzoo.fun
-funding_url: https://openzoo.fun
+author_url: https://aichat.fyi
+funding_url: https://aichat.fyi
 version: 0.1.0
 license: MIT
-description: Route chats through openzoo.fun - leCore-backed inference, 480+ models, effectively unlimited context, pay-per-call. Works with the local x402 proxy (npx openzoo) today and the hosted endpoint when available.
+description: Route chats through aichat.fyi - leCore-backed inference, 480+ models, effectively unlimited context, pay-per-call. Works with the local x402 proxy (npx openzoo) today and the hosted endpoint when available.
 requirements: requests
 """
 
@@ -32,7 +32,7 @@ from pydantic import BaseModel, Field
 class Pipe:
     class Valves(BaseModel):
         # Default is the local proxy started by `npx openzoo`. The hosted endpoint is
-        # https://x402-tokens.fly.dev/v1 (api.openzoo.fun/v1 404s -- it is the
+        # https://aichat.fyi/v1 (api.aichat.fyi/v1 404s -- it is the
         # website, not the gateway).
         # NOTE if you run open-webui in Docker (the documented install): set
         # this to http://host.docker.internal:8402/v1 -- inside a container
